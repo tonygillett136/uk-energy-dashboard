@@ -1,0 +1,60 @@
+MIT License
+
+Copyright (c) 2025 UK Energy Dashboard
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## Data Sources
+
+This software uses data from the following public APIs and sources:
+
+1. **Carbon Intensity API** (https://carbonintensity.org.uk/)
+   - Provided by National Grid ESO
+   - Licensed under Open Government Licence v3.0
+   - Real-time carbon intensity and generation mix data for Great Britain
+
+2. **Elexon BMRS API** (https://www.elexon.co.uk/data/)
+   - Provided by Elexon Ltd
+   - Subject to Elexon's terms of use
+   - UK wholesale electricity market data
+
+3. **National Grid ESO Data Portal** (https://data.nationalgrideso.com/)
+   - Provided by National Grid Electricity System Operator
+   - Licensed under Open Government Licence v3.0
+   - Historical electricity system data and forecasts
+
+## Third-Party Dependencies
+
+This software includes the following third-party libraries:
+
+- React (MIT License)
+- TypeScript (Apache License 2.0)
+- Vite (MIT License)
+- TanStack Query (MIT License)
+- Axios (MIT License)
+
+For a complete list of dependencies and their licenses, see package.json and the node_modules directory.
+
+## Disclaimer
+
+The information provided by this software is for educational and informational purposes only. While we strive to ensure accuracy, we make no warranties about the completeness, reliability, or accuracy of the data. The electricity market data is sourced from public APIs and may be subject to delays, errors, or interruptions. Users should verify important information with official sources before making decisions based on this data.
+
+This software is not affiliated with or endorsed by National Grid ESO, Elexon, or any other electricity market operator.
